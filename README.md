@@ -16,6 +16,11 @@
 
 ### 📊 Projects
 
+#### 🇧🇷 Brazilian E-Commerce Performance Dashboard (Power BI)
+A multi-table project on 99K Olist orders: Excel cleaning, a star-schema data model, DAX KPIs and a 4-page interactive report covering sales, customers & sellers, and delivery & satisfaction.
+
+<a href="https://github.com/yousseffathy2000/Brazilian-E-Commerce-Olist-Dashboard"><img src="https://github.com/yousseffathy2000/Brazilian-E-Commerce-Olist-Dashboard/blob/main/02_sales_overview.png?raw=true" alt="Brazilian E-Commerce Performance Dashboard" width="100%"/></a>
+
 #### 🏆 UEFA European Championship Dashboard (Power BI)
 Every Euro final from 1960 to 2024: titles and hosts by country, a full finals table and a host-nations map.
 
